@@ -1,5 +1,0 @@
-.env
-*.o
-rupeesense
-build/
-.DS_Store
